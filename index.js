@@ -18,3 +18,5 @@ function card(){
 card()
 const third ="my third command"
 console.log(third)
+
+console.log('last')
