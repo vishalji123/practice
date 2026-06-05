@@ -5,3 +5,9 @@ console.log(first)
 
 const second = "my second command"
 console.log(second)
+
+function upi(){
+    console.log('upi added')
+}
+
+upi()
