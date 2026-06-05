@@ -11,3 +11,8 @@ function upi(){
 }
 
 upi()
+
+function card(){
+    console.log('card added')
+}
+card()
